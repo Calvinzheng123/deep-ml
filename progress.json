@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T04:07:02.482Z",
+  "generated_at": "2026-12-01T16:12:37.370Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -595,6 +595,19 @@
       "last_pushed_at": "2026-11-27T04:07:01.251Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:2088": {
+      "kind": "problem",
+      "id": "2088",
+      "title": "Binary Tree Traversals and Left and Right Side Views",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2088",
+      "path": "problems/2088-binary-tree-traversals-and-left-and-right-side-views",
+      "first_solved_at": "2026-12-01T16:12:36.558Z",
+      "last_pushed_at": "2026-12-01T16:12:36.558Z",
+      "language": "python",
+      "lines": 67
     }
   }
 }

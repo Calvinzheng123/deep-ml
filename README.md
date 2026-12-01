@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 38 problems · 1 labs · 8 math
+**48** solved · 39 problems · 1 labs · 8 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-11-25 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-10-28 | [solution](problems/1108-average-per-group) |
+| [Binary Tree Traversals and Left and Right Side Views](https://www.deep-ml.com/problems/2088) | easy | 2026-12-01 | [solution](problems/2088-binary-tree-traversals-and-left-and-right-side-views) |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-10-18 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-11-17 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-11-26 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
